@@ -14,7 +14,7 @@ Open <http://localhost:8000>. Stop the server with Ctrl+C.
 
 ## Publish with GitHub Pages
 
-The repository should be named `WolfRescom.github.io` under the `WolfRescom` GitHub account. In **Settings → Pages**, choose **Deploy from a branch**, then **main** and **/(root)**. The public address will be <https://wolfrescom.github.io/>. The `.nojekyll` file tells Pages to serve the static files directly.
+The repository should be named `kunaltiwari-cs.github.io` under the `kunaltiwari-cs` GitHub organization. In **Settings → Pages**, choose **Deploy from a branch**, then **main** and **/(root)**. The public address will be <https://kunaltiwari-cs.github.io/>. The `.nojekyll` file tells Pages to serve the static files directly. The organization hosts the website; the main personal GitHub account and project links remain `WolfRescom`.
 
 Official setup instructions: <https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site>
 
